@@ -13,14 +13,14 @@ Metric: Mean Absolute Error (MAE).
 | Ridge regression (Exp. 1) | 113.78 | 113.48 |
 | Ridge + agent_id (Exp. 2) | 112.37 | 112.17 |
 
-See [`experiments.md`](experiments.md) for the full log.
+See [`Experiments.md`](Experiments.md) for the full log.
 
 ## Structure
 
 - `Notebooks/01_data_cleaning.ipynb`: cleaning, exports cleaned files
 - `Notebooks/02_eda.ipynb`: exploration
 - `Notebooks/03_model_building.ipynb`: model, validation, submission
-- `experiments.md`: experiment log
+- `Experiments.md`: experiment log
 
 ## Approach
 
