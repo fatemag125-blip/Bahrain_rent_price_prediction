@@ -17,9 +17,9 @@ See [`experiments.md`](experiments.md) for the full log.
 
 ## Structure
 
-- `notebooks/01_data_cleaning.ipynb`: cleaning, exports cleaned files
-- `notebooks/02_eda.ipynb`: exploration
-- `notebooks/03_model_building.ipynb`: model, validation, submission
+- `Notebooks/01_data_cleaning.ipynb`: cleaning, exports cleaned files
+- `Notebooks/02_eda.ipynb`: exploration
+- `Notebooks/03_model_building.ipynb`: model, validation, submission
 - `experiments.md`: experiment log
 
 ## Approach
