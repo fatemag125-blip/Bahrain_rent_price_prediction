@@ -39,9 +39,10 @@ See [`Experiments.md`](Experiments.md) for the full log.
 - **Baseline model:** Ridge linear regression in a scikit-learn pipeline (one-hot encoding + scaling),
   trained on log(rent), validated on a 20% hold-out of the data.
 - **Final model:** a stacking ensemble of Ridge, bagged decision trees, gradient boosting and KNN.
-  Ridge uses all 485 columns (including the interactions and word columns), and the trees use the
-  smaller 72-column set. "Twin features" (the median rent of similar listings, computed out-of-fold
-  so a listing never sees its own rent) were added on top.
+  Ridge and the tree models use all the columns (interactions, word columns and the twin features);
+  KNN uses a small set of columns (property type, city, area, furnished, bedrooms, bathrooms, size).
+  "Twin features" (the median rent of similar listings, computed out-of-fold so a listing never sees
+  its own rent) were added on top. A final linear model learns how much to trust each of the four models.
 
 ## Run
 
