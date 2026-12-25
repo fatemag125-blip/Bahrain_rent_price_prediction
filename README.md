@@ -49,5 +49,5 @@ See [`Experiments.md`](Experiments.md) for the full log.
 The competition data is not included in this repository. Download `train.csv`, `test.csv` and
 `sample_submission.csv` from the Kaggle competition page and place them in the same folder as the
 notebooks, then run the notebooks in order: 01 (creates `train_clean.csv` and `test_clean.csv`),
-02, 03 (creates the submission file).
+02, 03 (creates the submission file).\
 Requirements: pandas, numpy, scikit-learn, matplotlib, seaborn.
